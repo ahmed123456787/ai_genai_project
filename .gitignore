@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+models/
+figures/
+data/scifact*
+*.zip
+*.joblib
+runs_test.json
